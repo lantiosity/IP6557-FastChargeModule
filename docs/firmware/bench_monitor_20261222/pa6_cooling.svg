@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="312" viewBox="0 0 690 312">
+<title>PA6 冷却时的实测电压</title>
+<rect width="690" height="312" fill="#ffffff"/>
+<g font-family="Segoe UI, Microsoft YaHei, sans-serif" fill="#234057" font-size="13">
+<text x="20" y="26" font-weight="bold" font-size="17">PA6 电压随冷却时间的变化</text>
+<text x="660" y="26" text-anchor="end">输入 20 V · 14 组采样</text><path d="M62 252 H614" stroke="#d2dfe7"/><text x="52" y="256" text-anchor="end">2.4 V</text>
+<path d="M62 202 H614" stroke="#d2dfe7"/><text x="52" y="206" text-anchor="end">2.5 V</text>
+<path d="M62 152 H614" stroke="#d2dfe7"/><text x="52" y="156" text-anchor="end">2.6 V</text>
+<path d="M62 102 H614" stroke="#d2dfe7"/><text x="52" y="106" text-anchor="end">2.7 V</text>
+<path d="M62 52 H614" stroke="#d2dfe7"/><text x="52" y="56" text-anchor="end">2.8 V</text>
+<text x="62" y="278" text-anchor="middle">0 s</text><text x="200" y="278" text-anchor="middle">10 s</text><text x="338" y="278" text-anchor="middle">20 s</text><text x="476" y="278" text-anchor="middle">30 s</text><text x="614" y="278" text-anchor="middle">40 s</text><polyline fill="none" stroke="#008674" stroke-width="3" points="62.0,64.5 104.5,91.8 146.9,132.0 189.4,153.5 231.8,167.4 274.2,179.1 316.6,189.0 359.1,199.4 401.5,205.9 443.9,212.2 486.3,218.6 528.7,223.0 571.2,229.1 613.6,235.0"/><circle cx="62.0" cy="64.5" r="4" stroke="white" fill="#008674"/>
+<circle cx="104.5" cy="91.8" r="4" stroke="white" fill="#008674"/>
+<circle cx="146.9" cy="132.0" r="4" stroke="white" fill="#008674"/>
+<circle cx="189.4" cy="153.5" r="4" stroke="white" fill="#008674"/>
+<circle cx="231.8" cy="167.4" r="4" stroke="white" fill="#008674"/>
+<circle cx="274.2" cy="179.1" r="4" stroke="white" fill="#008674"/>
+<circle cx="316.6" cy="189.0" r="4" stroke="white" fill="#008674"/>
+<circle cx="359.1" cy="199.4" r="4" stroke="white" fill="#008674"/>
+<circle cx="401.5" cy="205.9" r="4" stroke="white" fill="#008674"/>
+<circle cx="443.9" cy="212.2" r="4" stroke="white" fill="#008674"/>
+<circle cx="486.3" cy="218.6" r="4" stroke="white" fill="#008674"/>
+<circle cx="528.7" cy="223.0" r="4" stroke="white" fill="#008674"/>
+<circle cx="571.2" cy="229.1" r="4" stroke="white" fill="#008674"/>
+<circle cx="613.6" cy="235.0" r="4" stroke="white" fill="#008674"/>
+<text x="83" y="60" fill="#006d61">2.775 V</text><text x="619" y="227" fill="#006d61">2.434 V</text>
+<text x="338" y="302" text-anchor="middle">自本段记录开始的时间</text></g></svg>

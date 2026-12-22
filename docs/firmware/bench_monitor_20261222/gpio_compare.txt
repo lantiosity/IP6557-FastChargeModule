@@ -1,0 +1,51 @@
+
+build/gpio_compare.o:	file format elf32-littlearm
+
+Disassembly of section .text:
+
+00000000 <direct_high>:
+       0: 4801         	ldr	r0, [pc, #0x4]          @ 0x8 <direct_high+0x8>
+       2: 2140         	movs	r1, #0x40
+       4: 6001         	str	r1, [r0]
+       6: 4770         	bx	lr
+       8: 10 0c 01 40  	.word	0x40010c10
+
+0000000c <ll_high>:
+       c: 4801         	ldr	r0, [pc, #0x4]          @ 0x14 <ll_high+0x8>
+       e: 2140         	movs	r1, #0x40
+      10: 6001         	str	r1, [r0]
+      12: 4770         	bx	lr
+      14: 10 0c 01 40  	.word	0x40010c10
+
+00000018 <direct_low>:
+      18: 4802         	ldr	r0, [pc, #0x8]          @ 0x24 <direct_low+0xc>
+      1a: f44f 0180    	mov.w	r1, #0x400000
+      1e: 6001         	str	r1, [r0]
+      20: 4770         	bx	lr
+      22: bf00         	nop
+      24: 10 0c 01 40  	.word	0x40010c10
+
+00000028 <ll_low>:
+      28: 4801         	ldr	r0, [pc, #0x4]          @ 0x30 <ll_low+0x8>
+      2a: 2140         	movs	r1, #0x40
+      2c: 6001         	str	r1, [r0]
+      2e: 4770         	bx	lr
+      30: 14 0c 01 40  	.word	0x40010c14
+
+00000034 <direct_sample>:
+      34: 4802         	ldr	r0, [pc, #0x8]          @ 0x40 <direct_sample+0xc>
+      36: 6800         	ldr	r0, [r0]
+      38: b2c0         	uxtb	r0, r0
+      3a: 09c0         	lsrs	r0, r0, #0x7
+      3c: 4770         	bx	lr
+      3e: bf00         	nop
+      40: 08 0c 01 40  	.word	0x40010c08
+
+00000044 <ll_sample>:
+      44: 4802         	ldr	r0, [pc, #0x8]          @ 0x50 <ll_sample+0xc>
+      46: 6800         	ldr	r0, [r0]
+      48: b2c0         	uxtb	r0, r0
+      4a: 09c0         	lsrs	r0, r0, #0x7
+      4c: 4770         	bx	lr
+      4e: bf00         	nop
+      50: 08 0c 01 40  	.word	0x40010c08
